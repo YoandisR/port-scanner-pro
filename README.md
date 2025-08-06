@@ -93,7 +93,8 @@ sudo python3 scanner.py target.com \
 
 ### 3. Análisis de servicios web
 ```bash
-python3 scanner.py empresa.com \
+# Escanear usando IP directamente
+python3 scanner.py 45.33.32.156 \
   --categories web \
   --service-detection \
   --banner \
