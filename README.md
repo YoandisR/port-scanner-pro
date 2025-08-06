@@ -23,29 +23,29 @@
 ```bash
 git clone https://github.com/YoandisR/port-scanner-pro.git
 cd port-scanner-pro
-chmod +x port_scanner.py
+chmod +x scanner.py
 ```
 
 ## 📖 Uso Básico
 
 ### Escaneo simple
 ```bash
-python3 port_scanner.py 192.168.1.1
+python3 scanner.py 192.168.1.1
 ```
 
 ### Escaneo con detección de servicios
 ```bash
-python3 port_scanner.py 192.168.1.1 --service-detection
+python3 scanner.py 192.168.1.1 --service-detection
 ```
 
 ### Escaneo de puertos específicos
 ```bash
-python3 port_scanner.py scanme.nmap.org -p "80,443,22,21"
+python3 scanner.py scanme.nmap.org -p "80,443,22,21"
 ```
 
 ### Escaneo de red completa
 ```bash
-python3 port_scanner.py 192.168.1.0/24 --common --threads 200
+python3 scanner.py 192.168.1.0/24 --common --threads 200
 ```
 
 ## 🎛️ Opciones Avanzadas
@@ -75,7 +75,7 @@ python3 port_scanner.py 192.168.1.0/24 --common --threads 200
 
 ### 1. Auditoría completa de red
 ```bash
-python3 port_scanner.py 10.0.0.0/16 \
+python3 scanner.py 10.0.0.0/16 \
   --service-detection \
   --banner \
   --categories web database remote_access \
@@ -85,7 +85,7 @@ python3 port_scanner.py 10.0.0.0/16 \
 
 ### 2. Escaneo sigiloso
 ```bash
-sudo python3 port_scanner.py target.com \
+sudo python3 scanner.py target.com \
   --scan-type syn \
   --timeout 0.5 \
   --threads 50
@@ -93,7 +93,7 @@ sudo python3 port_scanner.py target.com \
 
 ### 3. Análisis de servicios web
 ```bash
-python3 port_scanner.py empresa.com \
+python3 scanner.py empresa.com \
   --categories web \
   --service-detection \
   --banner \
